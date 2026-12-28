@@ -196,7 +196,7 @@ export default class StructureStripSection {
     // Title text
     const descriptionTitleText = document.createElement('span');
     descriptionTitleText.classList.add('h5p-structure-strip-text-strip-description-title-text');
-    descriptionTitleText.innerHTML = Util.htmlDecode(this.params.title);
+    descriptionTitleText.innerText = this.params.title;
     descriptionTitle.appendChild(descriptionTitleText);
 
     // Hint button

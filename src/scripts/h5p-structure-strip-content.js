@@ -245,7 +245,9 @@ export default class StructureStripContent {
         }
         else {
           feedbackTexts.push(
-            textTemplates.tooLong.replace(/@title/g, section.getTitle()).replace(/@chars/g, gap),
+            textTemplates.tooLong
+              .replace(/@title/g, () => Util.htmlEncode(section.getTitle()))
+              .replace(/@chars/g, gap),
           );
         }
       }
@@ -259,7 +261,9 @@ export default class StructureStripContent {
         }
         else {
           feedbackTexts.push(
-            textTemplates.tooShort.replace(/@title/g, section.getTitle()).replace(/@chars/g, gap),
+            textTemplates.tooShort
+              .replace(/@title/g, () => Util.htmlEncode(section.getTitle()))
+              .replace(/@chars/g, gap),
           );
         }
       }

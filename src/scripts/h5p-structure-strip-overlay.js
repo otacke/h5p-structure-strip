@@ -113,7 +113,7 @@ export default class Overlay {
    * @param {string} [title] Title to set.
    */
   setTitle(title = '') {
-    this.title.innerHTML = Util.htmlDecode(title);
+    this.title.innerText = title;
   }
 
   /**

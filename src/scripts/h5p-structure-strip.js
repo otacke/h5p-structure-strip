@@ -58,7 +58,7 @@ export default class StructureStrip extends H5P.Question {
 
     // Decode a11y labels
     for (let item in this.params.a11y) {
-      this.params.a11y[item] = Util.htmlDecode(this.params.a11y[item]);
+      this.params.a11y[item] = Util.toPlainText(this.params.a11y[item]);
     }
 
     this.contentId = contentId;
